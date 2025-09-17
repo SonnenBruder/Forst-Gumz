@@ -12,6 +12,12 @@
   to = "/index.html"
   status = 200
 
+[[redirects]]
+  from = "https://www.forestgumz.de/*"
+  to = "https://forestgumz.de/:splat"
+  status = 301
+  force = true
+
 # Form-Einstellungen für Netlify Forms
 [forms]
   spam_detection = true
