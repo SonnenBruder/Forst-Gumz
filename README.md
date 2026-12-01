@@ -1,5 +1,6 @@
-# Friedemann Gumz - Forstbewertung Schorndorf
 [![Netlify Status](https://api.netlify.com/api/v1/badges/fbb32763-462b-4ade-b475-ff7693af8b52/deploy-status)](https://app.netlify.com/projects/forest-gumz/deploys)
+# Friedemann Gumz - Forstbewertung Schorndorf
+
 Eine Single Page Application für das Forstbewertungsunternehmen Friedemann Gumz in Schorndorf, Baden-Württemberg.
 
 ## 🌲 Über das Projekt
